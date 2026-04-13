@@ -1,0 +1,14 @@
+{
+  "name": "rental-platform-root",
+  "version": "1.0.0",
+  "description": "Root management for Rental Platform",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "seed": "cd backend && node seed.js",
+    "health": "curl http://localhost:5000/api/health"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
