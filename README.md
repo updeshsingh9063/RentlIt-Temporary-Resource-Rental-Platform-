@@ -105,4 +105,4 @@ Lost access? The system uses a hashed token-based recovery protocol via Gmail SM
 **ECOSYSTEM**: SYNCED 🟢  
 **SECURITY**: ACTIVE 🟢
 
-*Synthesized with ❤️ by the RentIt Engineering Team.*
+*Synthesized with ❤️ by the Updesh Singh.*
